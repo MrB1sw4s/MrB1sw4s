@@ -10,10 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/biswas0xb"><img src="https://img.shields.io/badge/LinkedIn-biswas0xb-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  
   <a href="mailto:soumyadip022@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <img src="https://img.shields.io/badge/ISO%2027001%3A2022-Lead%20Auditor-00e5ff?style=for-the-badge&logo=letsencrypt&logoColor=black"/>
-  <img src="https://img.shields.io/badge/GATE-2024%20Qualified-2ea44f?style=for-the-badge"/>
+  
 </p>
 
 ---
