@@ -9,10 +9,8 @@
   </a>
 </p>
 
-<p align="center">
-  
+<p align="center">  
   <a href="mailto:soumyadip022@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  
 </p>
 
 ---
